@@ -1,0 +1,20 @@
+{
+  "name": "billiard",
+  "package": "billiard",
+  "version": "1.0.0",
+  "title": "مكتبة billiard للغة APL",
+  "description": "مكتبة billiard للغة APL. كلمات عربية للغة APL تلف حزمة billiard.",
+  "entry": "billiard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "billiard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "billiard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-billiard"
+}
